@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RideUni.MVVM.Views.OfrecerRidePage"
+             BackgroundColor="White">
+
+
+    <VerticalStackLayout Padding="20" Spacing="20">
+        <Label Text="Ofrecer Raite" FontSize="26" FontAttributes="Bold" />
+
+
+        <Entry Placeholder="Origen" />
+        <Entry Placeholder="Destino" />
+        <Entry Placeholder="Hora" />
+        <Entry Placeholder="Asientos disponibles" Keyboard="Numeric" />
+
+
+        <Button Text="Publicar Raite"
+                BackgroundColor="#4CAF50"
+                TextColor="White"
+                CornerRadius="18" />
+    </VerticalStackLayout>
+</ContentPage>

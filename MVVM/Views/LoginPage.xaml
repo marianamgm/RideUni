@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RideUni.MVVM.Views.LoginPage"
+             BackgroundColor="White">
+
+
+    <VerticalStackLayout Padding="30" Spacing="25">
+        <Image Source="logo.png" HeightRequest="120" HorizontalOptions="Center" />
+
+
+        <Entry Placeholder="Correo" Keyboard="Email" />
+        <Entry Placeholder="Contraseña" IsPassword="True" />
+
+
+        <Button Text="Iniciar Sesión"
+                BackgroundColor="#2196F3"
+                TextColor="White"
+                CornerRadius="18" />
+
+
+        <Button Text="Crear cuenta"
+                BackgroundColor="Transparent"
+                TextColor="#2196F3" />
+    </VerticalStackLayout>
+</ContentPage>

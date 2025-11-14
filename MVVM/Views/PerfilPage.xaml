@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="RideUni.MVVM.Views.PerfilPage"
+             Title="PerfilPage">
+    <ScrollView>
+        <VerticalStackLayout Padding="20" Spacing="20">
+            <Frame CornerRadius="80" HeightRequest="160" WidthRequest="160" HorizontalOptions="Center">
+                <Image Source="profile_placeholder.png" Aspect="AspectFill"/>
+            </Frame>
+
+
+            <Label Text="Nombre del Usuario" FontSize="24" HorizontalOptions="Center"/>
+            <Label Text="correo@ejemplo.com" FontSize="14" HorizontalOptions="Center"/>
+
+
+            <Button Text="Editar perfil" />
+            <Button Text="Mis viajes" />
+            <Button Text="Cerrar sesión" TextColor="Red"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
